@@ -1,0 +1,9 @@
+- document crt shader
+  - crt guest advanced ntsc
+  - quality = 0
+  - interm = 0
+  - (link to guest advanced download)
+- document lcd shader
+  - simpletex_lcd_720p
+  - grid intensity = .75
+  - darken grid = .5
